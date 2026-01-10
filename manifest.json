@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Frens Edge Switch",
+  "version": "0.1.0",
+  "description": "Open the current tab (or a link) in Microsoft Edge.",
+  "permissions": ["tabs", "storage", "contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Frens Edge Switch",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "options_ui": {
+    "page": "pages/options.html",
+    "open_in_tab": true
+  },
+  "commands": {
+    "open-current-tab-in-edge": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E",
+        "mac": "Command+Shift+E"
+      },
+      "description": "Open current tab in Microsoft Edge"
+    },
+    "open-current-tab-in-edge-and-close": {
+      "description": "Open current tab in Microsoft Edge and close the original tab"
+    }
+  }
+}
